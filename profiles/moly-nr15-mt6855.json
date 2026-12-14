@@ -1,0 +1,12 @@
+{
+  "name": "moly-nr15-mt6855",
+  "description": "MediaTek MD MOLY.NR15.R3.MP on MT6855 (nanoMIPS) exception layout",
+  "arch": "nanomips",
+  "detect": {
+    "modem_version": "^MOLY\\.NR15\\.",
+    "chip": "MT6855"
+  },
+  "emm_backup": {
+    "buf_ptr": "0x28b6058c"
+  }
+}
